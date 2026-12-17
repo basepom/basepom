@@ -15,6 +15,9 @@ The POMs always provide an argument line to the Surefire and Failsafe plugins. S
 
 Changed the default value for `basepom.compiler.use-incremental-compilation` to `true` by default so the compiler rechecks unchanged callers when a method is renamed or removed.
 
+Clarify how integration tests should be setup within a BasePOM project.
+
+
 * Bump the Maven distribution used by the wrapper to 3.10.3 (from 3.10.0).
 * Bump build-helper-maven-plugin to 3.9.0 (from 3.6.2).
 * Bump the Enforcer plugin to 3.7.0 (from 3.6.3).

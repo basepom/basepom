@@ -450,7 +450,9 @@ The Apache Maven `surefire` plugin is active by default. Any other test plugin s
 
 ==== Integration Tests
 
-Apache Maven supports multiple plugins for integration tests. BasePOM supports the `failsafe` and the `invoker` plugin for integration tests.
+BasePOM expects unit tests in `src/test/java` and integration tests as separate Maven projects under `src/it`. Give each integration test its own POM, for example `src/it/basic/pom.xml`. The Maven Invoker Plugin runs these projects during `mvn verify` using `src/it/settings.xml`. If no custom settings are needed, the file can contain just `<settings/>`.
+
+BasePOM does not support `*IT.java` integration tests in `src/test/java`. BasePOM provides default settings for Failsafe, but projects using this layout must configure test execution and coverage collection themselves.
 
 [%header, cols="<2, ^1, ^1, ^1, <5", stripe=none]
 |===
