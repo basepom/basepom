@@ -168,7 +168,6 @@
                                 <version>${project.version}</version>
                                 <repositoryId>${basepom.central-publishing.repo-id}</repositoryId>
                                 <url>https://repo.maven.apache.org/maven2</url>
-                                <updateReleaseInfo>true</updateReleaseInfo>
                                 <!-- sign-and-deploy-file -->
                             </configuration>
                         </plugin>
