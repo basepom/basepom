@@ -17,6 +17,7 @@ Changed the default value for `basepom.compiler.use-incremental-compilation` to 
 
 Clarify how integration tests should be setup within a BasePOM project.
 
+Skipping integration tests with `basepom.it.skip=true` now also skips the Maven Invoker Plugin's installation step. Set `basepom.it.skip-install=false` to install the test prerequisites anyway.
 
 * Bump the Maven distribution used by the wrapper to 3.10.3 (from 3.10.0).
 * Bump build-helper-maven-plugin to 3.9.0 (from 3.6.2).
