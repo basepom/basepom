@@ -868,6 +868,8 @@ This profile adds the following reports to the site build:
 | `jacoco-maven-plugin` | report-integration
 |===
 
+The Maven Invoker Plugin's `report` goal has no `skip` parameter. Setting `basepom.it.skip=true` skips test execution, but the site can still include results from an earlier build.
+
 
 == Creating a PolicyPOM to apply a build policy
 
@@ -1133,7 +1135,6 @@ The `foundation` BasePOM provides basic configuration for the Maven autogenerate
 | basepom.site.scm.checkout-directory | `${java.io.tmpdir}/gh-pages-publish/${project.name}` | sometimes       | foundation | the local checkout directory for the site.
 | basepom.site.scm.comment            |  `Site checkin for project ${project.name} (${project.version})` | sometimes | foundation | The commit message for a site checkin.
 | basepom.site.test.skip              | `${basepom.test.skip}`                               | rarely          | oss        | Skip test report generation.
-| basepom.site.it.skip                | `${basepom.it.skip}`                                 | rarely          | oss        | Skip integration test report generation.
 | basepom.site.skip-checkstyle        | `${basepom.check.skip-checkstyle}`                   | rarely          | oss        | Skip checkstyle report generation.
 | basepom.site.skip-coverage          | `${basepom.check.skip-coverage}`                     | rarely          | oss        | Skip coverage (jacoco) report generation.
 | basepom.site.skip-pmd               | `${basepom.check.skip-pmd}`                          | rarely          | oss        | Skip PMD report generation.

@@ -31,6 +31,10 @@ Skipping integration tests with `basepom.it.skip=true` now also skips the Maven 
 * Bump maven-dependency-analyzer to 1.18.0 (from 1.17.0).
 * Bump PMD to 7.30.0 (from 7.23.0).
 
+### Removed
+
+* Remove `basepom.site.it.skip`. The Maven Invoker Plugin's `report` goal ignored this setting.
+
 ## 71 - 2026-10-16
 
 ### Changed

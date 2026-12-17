@@ -79,7 +79,6 @@
 
         <!-- control reporting independently from the checkers -->
         <basepom.site.test.skip>${basepom.test.skip}</basepom.site.test.skip>
-        <basepom.site.it.skip>${basepom.it.skip}</basepom.site.it.skip>
         <basepom.site.skip-checkstyle>${basepom.check.skip-checkstyle}</basepom.site.skip-checkstyle>
         <basepom.site.skip-coverage>${basepom.check.skip-coverage}</basepom.site.skip-coverage>
         <basepom.site.skip-pmd>${basepom.check.skip-pmd}</basepom.site.skip-pmd>
@@ -444,9 +443,9 @@
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-invoker-plugin</artifactId>
                         <version>${dep.plugin.invoker.version}</version>
-                        <configuration>
-                            <skip>${basepom.site.it.skip}</skip>
-                        </configuration>
+                        <!-- TODO When we use an Invoker release that includes the change below,
+                             restore basepom.site.it.skip (default ${basepom.it.skip}) and bind it to skipInvokerReport.
+                             https://github.com/apache/maven-invoker-plugin/pull/834 -->
                         <reportSets>
                             <reportSet>
                                 <id>default</id>
