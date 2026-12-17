@@ -5,6 +5,26 @@ This is the changelog for the basepom project. It follows [Keep a Changelog v1.0
 Every release of this project is potentially incompatible to the previous one even though reasonable attempts are made to be drop-in compatible. There is only a major version number that is incremented with every release.
 
 
+## 72 - Unreleased
+
+### Changed
+
+Raise the minimum build JDK and the default Java target for main and test sources from 17 to 21. Projects that still need Java 17 bytecode can set `project.build.targetJdk` to `17` while building with JDK 21 or later.
+
+The POMs always provide an argument line to the Surefire and Failsafe plugins. Starting with this release, setting the fork count to 0 with `basepom.test.fork-count` is no longer supported and will fail builds.
+
+* Bump the Maven distribution used by the wrapper to 3.10.3 (from 3.10.0).
+* Bump build-helper-maven-plugin to 3.9.0 (from 3.6.2).
+* Bump the Enforcer plugin to 3.7.0 (from 3.6.3).
+* Bump the git-commit-id plugin to 10.1.0 (from 10.0.1).
+* Bump the JaCoCo plugin to 0.8.16 (from 0.8.15).
+* Bump the Njord plugin and Maven 3 extension to 0.10.0 (from 0.9.10).
+* Bump Surefire, Failsafe and Surefire Report to 3.7.0 (from 3.6.0).
+* Bump AsciidoctorJ to 3.1.0 (from 3.0.1).
+* Bump Checkstyle to 14.5.0 (from 13.4.0).
+* Bump maven-dependency-analyzer to 1.18.0 (from 1.17.0).
+* Bump PMD to 7.30.0 (from 7.23.0).
+
 ## 71 - 2026-10-16
 
 ### Changed
