@@ -5,7 +5,7 @@ This is the changelog for the basepom project. It follows [Keep a Changelog v1.0
 Every release of this project is potentially incompatible to the previous one even though reasonable attempts are made to be drop-in compatible. There is only a major version number that is incremented with every release.
 
 
-## 72 - Unreleased
+## 72 - 2026-12-16
 
 ### Changed
 

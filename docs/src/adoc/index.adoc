@@ -41,6 +41,7 @@ This is the documentation for the current development state of the BasePOM proje
 
 === Release documentation
 
+* https://basepom.org/releases/72[Release 72 — 2026-12-16]
 * https://basepom.org/releases/71[Release 71 — 2026-10-16]
 * https://basepom.org/releases/70[Release 70 — 2026-10-15]
 * https://basepom.org/releases/69[Release 69 — 2026-04-02]
