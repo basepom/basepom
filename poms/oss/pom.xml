@@ -278,7 +278,6 @@
                 <version>${dep.plugin.jxr.version}</version>
                 <configuration>
                     <skip>${basepom.site.skip-javadoc}</skip>
-                    <failOnError>${basepom.site.fail-javadoc}</failOnError>
                 </configuration>
                 <reportSets>
                     <reportSet>
@@ -297,7 +296,6 @@
                 <configuration>
                     <skip>${basepom.site.skip-pmd}</skip>
                     <targetJdk>${project.build.targetJdk}</targetJdk>
-                    <sourceEncoding>${project.build.sourceEncoding}</sourceEncoding>
                     <linkXRef>true</linkXRef>
                 </configuration>
                 <reportSets>
@@ -315,16 +313,8 @@
                 <artifactId>spotbugs-maven-plugin</artifactId>
                 <version>${dep.plugin.spotbugs.version}</version>
                 <configuration>
-                    <dependencies>
-                        <dependency>
-                            <groupId>org.basepom</groupId>
-                            <artifactId>basepom-policy</artifactId>
-                            <version>${dep.basepom-policy.version}</version>
-                        </dependency>
-                    </dependencies>
                     <skip>${basepom.site.skip-spotbugs}</skip>
                     <maxHeap>${basepom.build.maxheap-mb}</maxHeap>
-                    <excludeFilterFile>spotbugs/spotbugs-suppress.xml</excludeFilterFile>
                 </configuration>
             </plugin>
 
