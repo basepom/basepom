@@ -387,7 +387,7 @@ Language compilers should support all properties in this section. By default, Ba
 | Property Name                                 | Default Value                              | customization | defined in | function
 | basepom.compiler.fail-warnings                | `false`                                    | sometimes     | foundation | Fail compilations if warnings are present.
 | basepom.compiler.parameters                   | `true`                                     | rarely        | foundation | Generate metadata for reflection on parameter names. By default, this is activated.
-| basepom.compiler.use-incremental-compilation  | false                                      | sometimes     | foundation | If a language compiler supports incremental compilation, it should use this property for control. The compiler plugin supports this flag.
+| basepom.compiler.use-incremental-compilation  | `true`                                     | sometimes     | foundation | Recompile all sources in the module when the Maven Compiler Plugin detects a change to a source file or dependency.
 |===
 
 ==== Artifact installation, deployment and release customization

@@ -126,8 +126,8 @@
         <basepom.compiler.fail-warnings>false</basepom.compiler.fail-warnings>
         <!-- add the parameters of methods and constructors to the class files -->
         <basepom.compiler.parameters>true</basepom.compiler.parameters>
-        <!-- only turn on if using a non-standard-jdk compiler -->
-        <basepom.compiler.use-incremental-compilation>false</basepom.compiler.use-incremental-compilation>
+        <!-- recompile callers when a source file changes to catch incompatible API changes -->
+        <basepom.compiler.use-incremental-compilation>true</basepom.compiler.use-incremental-compilation>
 
         <!-- define minimum level for pmd to fail the build -->
         <basepom.pmd.fail-level>4</basepom.pmd.fail-level>
