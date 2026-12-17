@@ -687,7 +687,6 @@
                         <skip>${basepom.check.skip-checkstyle}</skip>
                         <failOnViolation>${basepom.check.fail-checkstyle}</failOnViolation>
                         <violationSeverity>${basepom.check.checkstyle-severity}</violationSeverity>
-                        <inputEncoding>${project.build.sourceEncoding}</inputEncoding>
                         <consoleOutput>true</consoleOutput>
                     </configuration>
                 </plugin>
@@ -1079,6 +1078,9 @@
                         <goals>
                             <goal>check</goal>
                         </goals>
+                        <configuration>
+                            <inputEncoding>${project.build.sourceEncoding}</inputEncoding>
+                        </configuration>
                     </execution>
                 </executions>
             </plugin>
