@@ -9,15 +9,11 @@ Every release of this project is potentially incompatible to the previous one ev
 
 ### Changed
 
-Raise the minimum build JDK and the default Java target for main and test sources from 17 to 21. Projects that still need Java 17 bytecode can set `project.build.targetJdk` to `17` while building with JDK 21 or later.
-
-The POMs always provide an argument line to the Surefire and Failsafe plugins. Starting with this release, setting the fork count to 0 with `basepom.test.fork-count` is no longer supported and will fail builds.
-
-Changed the default value for `basepom.compiler.use-incremental-compilation` to `true` by default so the compiler rechecks unchanged callers when a method is renamed or removed.
-
-Clarify how integration tests should be setup within a BasePOM project.
-
-Skipping integration tests with `basepom.it.skip=true` now also skips the Maven Invoker Plugin's installation step. Set `basepom.it.skip-install=false` to install the test prerequisites anyway.
+- Raise the minimum build JDK and the default Java target for main and test sources from 17 to 21. Projects that still need Java 17 bytecode can set `project.build.targetJdk` to `17` while building with JDK 21 or later.
+- The POMs always provide an argument line to the Surefire and Failsafe plugins. Starting with this release, setting the fork count to 0 with `basepom.test.fork-count` is no longer supported and will fail builds.
+- Changed the default value for `basepom.compiler.use-incremental-compilation` to `true` by default so the compiler rechecks unchanged callers when a method is renamed or removed.
+- Clarify how integration tests should be setup within a BasePOM project.
+- Skipping integration tests with `basepom.it.skip=true` now also skips the Maven Invoker Plugin's installation step. Set `basepom.it.skip-install=false` to install the test prerequisites anyway.
 
 * Bump the Maven distribution used by the wrapper to 3.10.3 (from 3.10.0).
 * Bump build-helper-maven-plugin to 3.9.0 (from 3.6.2).
