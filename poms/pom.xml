@@ -44,6 +44,10 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-install-plugin</artifactId>
+                        <!-- TODO When we upgrade to an Install Plugin release that includes PR #525,
+                             restore <skip>false</skip> in all three install-file executions to override
+                             this module's basepom.install.skip=true.
+                             https://github.com/apache/maven-install-plugin/pull/525 -->
                         <executions>
                             <execution>
                                 <id>foundation</id>
@@ -52,7 +56,6 @@
                                     <goal>install-file</goal>
                                 </goals>
                                 <configuration>
-                                    <skip>false</skip>
                                     <artifactId>basepom-foundation</artifactId>
                                     <file>${basedir}/foundation/pom.xml</file>
                                 </configuration>
@@ -64,7 +67,6 @@
                                     <goal>install-file</goal>
                                 </goals>
                                 <configuration>
-                                    <skip>false</skip>
                                     <artifactId>basepom-minimal</artifactId>
                                     <file>${basedir}/minimal/pom.xml</file>
                                 </configuration>
@@ -76,7 +78,6 @@
                                     <goal>install-file</goal>
                                 </goals>
                                 <configuration>
-                                    <skip>false</skip>
                                     <artifactId>basepom-oss</artifactId>
                                     <file>${basedir}/oss/pom.xml</file>
                                 </configuration>
